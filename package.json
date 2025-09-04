@@ -1,0 +1,23 @@
+{
+  "name": "products-rest",
+  "version": "1.0.0",
+  "description": "This will contain all the API's needed for our Project",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "dev": "nodemon --watch src --ext js src/server.js",
+    "start": "node src/server.js"
+  },
+  "author": "Abhey Khurana",
+  "license": "ISC",
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^17.2.1",
+    "express": "^5.1.0",
+    "pg": "^8.16.3",
+    "postgres": "^3.4.7"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.10"
+  }
+}
